@@ -19,7 +19,7 @@
                 </p>
                 <hr style="border-color: #334155;">
                 <p class="mb-0 small" style="color: #94A3B8;">
-                    Silakan pilih menu <strong>Project</strong> atau <strong>Users</strong> pada panel navigasi di sebelah kiri untuk mulai mengelola data.
+                    Silakan pilih menu <strong>Cabang Sekolah</strong> atau <strong>Users</strong> pada panel navigasi di sebelah kiri untuk mulai mengelola data.
                 </p>
             </div>
         </div>

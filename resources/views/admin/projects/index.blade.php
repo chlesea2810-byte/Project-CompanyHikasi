@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daftar Project - Admin Dashboard</title>
+    <title>Daftar School - Admin Dashboard</title>
     <link href="{{ asset('css/bootstrap.min.css') }}" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('DataTables/datatables.min.css') }}">
     <script src="{{ asset('DataTables/jquery-3.6.1.js') }}"></script>
@@ -151,7 +151,7 @@
                     <a class="nav-link {{ request()->routeIs('admin.home') ? 'active' : '' }}" href="{{ route('admin.home') }}">Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('admin.projects.*') ? 'active' : '' }}" href="{{ route('admin.projects.index') }}">Project</a>
+                    <a class="nav-link {{ request()->routeIs('admin.projects.*') ? 'active' : '' }}" href="{{ route('admin.projects.index') }}">Cabang Sekolah</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}" href="{{ route('admin.users.index') }}">Users</a>
@@ -170,7 +170,7 @@
     <div class="admin-content">
         <div class="d-flex justify-content-between align-items-center p-3 mb-4 
         rounded shadow-sm top-header">
-            <h3 class="fw-bold mb-0 text-white">Daftar Project</h3>
+            <h3 class="fw-bold mb-0 text-white">Daftar Cabang Sekolah</h3>
             <span class="fw-semibold" style="color: #94A3B8;">Halo, {{ Auth::user()->name }}</span>
         </div>
         
@@ -180,7 +180,7 @@
                 <h4 class="text-white">Data Project</h4>
                 <div class="d-flex gap-2">
                     <a href="{{ route('admin.projects.pdf') }}" class="btn btn-outline-light" target="_blank">Export PDF</a>
-                    <a href="{{ route('admin.projects.create') }}" class="btn btn-primary">Tambah Project</a>
+                    <a href="{{ route('admin.projects.create') }}" class="btn btn-primary">Tambah Data</a>
                 </div>
                 
             </div>
