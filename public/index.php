@@ -1,5 +1,13 @@
 <?php
 
+// Salin database SQLite ke folder /tmp yang writable jika berjalan di server Linux/Wasmer
+if (PHP_OS_FAMILY !== 'Windows' && file_exists(__DIR__.'/../database/database.sqlite')) {
+    $tmpDb = '/tmp/database.sqlite';
+    if (!file_exists($tmpDb)) {
+        copy(__DIR__.'/../database/database.sqlite', $tmpDb);
+    }
+}
+
 use Illuminate\Foundation\Application;
 use Illuminate\Http\Request;
 
