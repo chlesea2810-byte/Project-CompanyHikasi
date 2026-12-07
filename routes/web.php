@@ -7,6 +7,18 @@ use App\Http\Controllers\Api\UserController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\DashboardController;
 
+Route::get('/cek-db', function () {
+    $dbPath = config('database.connections.sqlite.database');
+    return [
+        'koneksi_aktif' => config('database.default'),
+        'lokasi_file_db' => $dbPath,
+        'file_ditemukan' => file_exists($dbPath),
+        'ukuran_file_bytes' => file_exists($dbPath) ? filesize($dbPath) : 0,
+        'jumlah_user' => \Illuminate\Support\Facades\DB::table('users')->count(),
+        'daftar_email_user' => \Illuminate\Support\Facades\DB::table('users')->pluck('email'),
+    ];
+});
+
 // --- Authentication Routes ---
 Route::middleware('guest')->group(function () {
     Route::get('/login', [LoginController::class, 'index'])->name('login');
